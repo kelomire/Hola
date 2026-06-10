@@ -1,0 +1,14 @@
+/home/anderson/hola/bin/Debug/net8.0/hola
+/home/anderson/hola/bin/Debug/net8.0/hola.deps.json
+/home/anderson/hola/bin/Debug/net8.0/hola.runtimeconfig.json
+/home/anderson/hola/bin/Debug/net8.0/hola.dll
+/home/anderson/hola/bin/Debug/net8.0/hola.pdb
+/home/anderson/hola/obj/Debug/net8.0/hola.GeneratedMSBuildEditorConfig.editorconfig
+/home/anderson/hola/obj/Debug/net8.0/hola.AssemblyInfoInputs.cache
+/home/anderson/hola/obj/Debug/net8.0/hola.AssemblyInfo.cs
+/home/anderson/hola/obj/Debug/net8.0/hola.csproj.CoreCompileInputs.cache
+/home/anderson/hola/obj/Debug/net8.0/hola.dll
+/home/anderson/hola/obj/Debug/net8.0/refint/hola.dll
+/home/anderson/hola/obj/Debug/net8.0/hola.pdb
+/home/anderson/hola/obj/Debug/net8.0/hola.genruntimeconfig.cache
+/home/anderson/hola/obj/Debug/net8.0/ref/hola.dll

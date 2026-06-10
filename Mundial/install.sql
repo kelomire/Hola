@@ -1,0 +1,3 @@
+SOURCE 00_DDL.sql
+SOURCE funciones.sql
+SOURCE 01_INSERTS.sql
